@@ -1,2 +1,2 @@
-- [Installation](/installation)
-- [Configuration](/configuration)
+- [Installation](./installation)
+- [Configuration](./configuration)
