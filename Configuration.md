@@ -1,5 +1,7 @@
 The configuration file is located at `/plugins/WebhookChatLogger/config.yml`.
 
+Any configuration changes can be reloaded on the fly using the `/webhookchatlogger reload` command. Permission for the reload command is `webhookchatlogger.reload`.
+
 # General options
 
 ### url
