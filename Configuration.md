@@ -7,6 +7,7 @@ Any configuration changes can be reloaded on the fly using the `/webhookchatlogg
 ### messageFormat
 Which format logged messages will use. Supports MiniMessage and MiniPlaceholders.
 Keep in mind that not all webhooks support all features e.g. colors.
+
 Available placeholders: `<author_name>`, `<author_display_name>`, `<message>`, `<timestamp>`
 
 ### timestampFormat
