@@ -4,31 +4,28 @@ Any configuration changes can be reloaded on the fly using the `/webhookchatlogg
 
 # General options
 
-### url
-The webhook URL.
+### messageFormat
+Which format logged messages will use. Supports MiniMessage and MiniPlaceholders.
+Keep in mind that not all webhooks support all features e.g. colors.
+Available placeholders: `<author_name>`, `<author_display_name>`, `<message>`, `<timestamp>`
 
-### client
-The format in which the webhook messages will be sent.
-
-List of supported formats:
-- `DISCORD`
+### timestampFormat
+Format for the <timestamp> placeholder.
 
 ### logCancelledMessages
 Whether cancelled chat messages should be sent to the webhook.
 
 # Client options
 ## Discord
-### messageStyle
-The style in which the messages are sent.
+### id
+Discord webhook's ID.
 
-- `MESSAGE` - The default and most compact of the three. Drawback with this method is that players can ping Discord users.
-- `EMBED_COMPACT` - While still being fairly compact, prevents players pinging Discord users. However keep in mind that embeds can be hidden quite easily which sometimes results in accidental message "deletions".
-- `EMBED_PRETTY` - Display's player head in addition to the message. Very space inefficient but visually the best.
+### token
+Discord webhook's secret token.
 
+### sendRate
+How often to send messages (in seconds).
+Should be a value between 1 and 10.
+The default value is 5.
 
-
-### messageFormat
-The format used for `EMBED_COMPACT` and `MESSAGE` styles.
-
-**Placeholders:** `%1$s` - Player name, `%2$s` - Message  
-**Default value:** `**%1$s > ** %2$s`
+### textReplacements
