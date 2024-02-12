@@ -8,13 +8,21 @@ Any configuration changes can be reloaded on the fly using the `/webhookchatlogg
 Which format logged messages will use. Supports MiniMessage and MiniPlaceholders.
 Keep in mind that not all webhooks support all features e.g. colors.
 
-Available placeholders: `<author_name>`, `<author_display_name>`, `<message>`, `<timestamp>`
-
-### timestampFormat
-Format for the <timestamp> placeholder.
+Available placeholders: `<author_name>`, `<author_display_name>`, `<message>`, `<timestamp>`, `<cancelled>`
 
 ### logCancelledMessages
 Whether cancelled chat messages should be sent to the webhook.
+
+## Placeholders
+### timestampFormat
+Format for the `<timestamp>` placeholder.
+
+### timeZone
+The timezone used in `<timestamp>` placeholder.  
+Set to 'default' to use the server timezone.
+
+### cancelled
+The text used in `<cancelled>` placeholder.
 
 # Client options
 ## Discord
