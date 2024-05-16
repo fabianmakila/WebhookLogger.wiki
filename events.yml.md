@@ -13,19 +13,63 @@ Some event formats also support additional placeholders which are listed below.
 ## Chat
 
 ### enabled
-Whether chat messages will be logged.
+**Description:** Whether chat messages will be logged.  
+**Default:** `true`
 
 ### format
-Which format logged messages will use. Supports MiniMessage and MiniPlaceholders.
-Keep in mind that not all webhooks support all features e.g. colors.
+**Description:** The webhook format for chat messages.  
+**Default:** `<cancelled>[<timestamp>] <audience_name>: <message>`  
+**Placeholders:** `<message>`, `<cancelled>`
 
-Placeholders: `<message>`, `<cancelled>`
-
-### logCancelledMessages
-Whether cancelled chat messages should be sent to the webhook.
+### logCancelled
+**Description:** Whether cancelled chat messages will be logged.  
+**Default:** `true`
 
 ## Command
 
+### enabled
+**Description:** Whether commands will be logged.  
+**Default:** `false`
+
+### format
+**Description:** The webhook format for executed commands.  
+**Default:** `<cancelled>[<timestamp>] <audience_display_name>: <command>`  
+**Placeholders:** `<command>`, `<cancelled>`
+
+### logCancelled
+**Description:** Whether cancelled commands will be logged.  
+**Default:** `true`
+
+### logConsole
+**Description:** Whether console commands will be logged.  
+**Default:** `false`
+
+### logOther
+**Description:** Whether other entities commands will be logged.  
+**Default:** `false`
+
 ## Death
 
+### enabled
+**Description:** Whether player deaths will be logged.  
+**Default:** `false`
+
+### format
+**Description:** The webhook format for when a player dies.  
+**Default:** `<cancelled>[<timestamp>] <message> (<location>)`  
+**Placeholders:** `<message>`, `<location>` `<cancelled>`
+
+### logCancelled
+**Description:** Whether cancelled death events will be logged.  
+**Default:** `false`
+
 ## Join/Quit
+
+### enabled
+**Description:** Whether player joins and quits will be logged.  
+**Default:** `false`
+
+### format
+**Description:** The webhook format for when a player joins or quits.  
+**Default:** `[<timestamp>] <message>`  
+**Placeholders:** `<message>`, `<address>`
