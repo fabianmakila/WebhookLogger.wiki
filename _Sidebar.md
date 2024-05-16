@@ -1,6 +1,7 @@
 # Setup
 - [Installation](./installation)
-- [Configuration](./configuration)
+- [config.yml](./config.yml)
+- [events.yml](./events.yml)
 
 # Webhooks
 - [Discord](./discord)
