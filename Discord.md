@@ -5,7 +5,7 @@ Start by clicking the "Edit Channel" icon on the right side of the text channel.
 Next navigate to the "Integrations" tab on the sidebar and click the "Create Webhook" button.
 
 > [!TIP]
-> It is recommended to create a new webhook for every single WebhookChatLogger instance to work around Discord's rate limits.
+> It is recommended to create a new webhook for every single WebhookLogger instance to work around Discord's rate limits.
 
 ![integrations-create-webhook](https://github.com/fabianmakila/WebhookChatLogger/assets/44451855/edbab549-ead1-4edc-ac04-54bf75a58221)
 
@@ -13,14 +13,10 @@ Here you can configure the name and icon of the webhook as well as copy the Webh
 
 ![webhook-settings](https://github.com/fabianmakila/WebhookChatLogger/assets/44451855/5c3c4bce-213a-41d6-83c5-40c80ce844d0)
 
-We will need the webhook ID and the token to configure WebhookChatLogger.
-Those can be both found in the Webhook URL.
+When you're done, press the "Copy Webhook URL" button. This will copy the URL to the clipboard.
 
-Press the "Copy Webhook URL" button.
-This will copy the URL to the clipboard.
-Paste the copied URL into something like notepad.
+Navigate to the WebhookLogger's main configuration (`config.yml`) and paste the copied URL into the Discord section like so:
 
-The Webhook URL will look something like this: `https://discord.com/api/webhooks/<id>/<token>`.
-From here we can extract both the ID and the token and put those into the WebhookChatLogger's configuration.
+![Discord configuration section](https://github.com/fabianmakila/WebhookLogger/assets/44451855/a8d53f4b-b7c2-47f0-aa6a-889c0dac4a04)
 
-Make sure to save the configuration after making changes. When you're done run the command `/webhookchatlogger reload`.
+Make sure to save the configuration after making changes. When you're done run the command `/webhooklogger reload`.
