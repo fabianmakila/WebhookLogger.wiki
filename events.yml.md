@@ -1,6 +1,6 @@
 Each of the events can be configured seperately. By default only the chat logging is enabled.
 
-The format in each event configuration supports MiniMessage and [MiniPlaceholders](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/User-Getting-Started).
+The format in each event configuration supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html) and [MiniPlaceholders](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/User-Getting-Started).
 
 There are common placeholders that work in every format:
 - `audience_name`
