@@ -18,7 +18,7 @@ Some event formats also support additional placeholders which are listed below.
 **Placeholders:** `<message>`, `<cancelled>`
 
 ### logCancelled
-**Description:** Whether this event should be logged even when cancelled.
+**Description:** Whether this event should be logged even when cancelled.  
 **Default:** `true`
 
 ## Command
@@ -29,7 +29,7 @@ Some event formats also support additional placeholders which are listed below.
 **Placeholders:** `<command>`, `<cancelled>`
 
 ### logCancelled
-**Description:** Whether this event should be logged even when cancelled.
+**Description:** Whether this event should be logged even when cancelled.  
 **Default:** `true`
 
 ### logConsole
@@ -48,7 +48,7 @@ Some event formats also support additional placeholders which are listed below.
 **Placeholders:** `<message>`, `<location>` `<cancelled>`
 
 ### logCancelled
-**Description:** Whether this event should be logged even when cancelled.
+**Description:** Whether this event should be logged even when cancelled.  
 **Default:** `false`
 
 ## Join/Quit
