@@ -16,8 +16,15 @@ Here you can configure the name and icon of the webhook as well as copy the Webh
 
 When you're done, press the "Copy Webhook URL" button. This will copy the URL to the clipboard.
 
-Navigate to the WebhookLogger's main configuration (`config.yml`) and paste the copied URL into the Discord section like so:
+Navigate to the WebhookLogger's main configuration (`config.yml`) and paste the copied URL into the `webhooks` section like so:
 
-![Discord configuration section](https://github.com/fabianmakila/WebhookLogger/assets/44451855/a8d53f4b-b7c2-47f0-aa6a-889c0dac4a04)
+```yml
+# You should only configure 1 webhook per Discord channel to avoid rate limits.
+# Available events: CHAT, COMMAND, DEATH and JOINQUIT
+webhooks:
+- url: 'https://discord.com/api/webhooks/<id>/<token>'
+  events:
+  - CHAT
+```
 
 Make sure to save the configuration after making changes. When you're done run the command `/webhooklogger reload`.
