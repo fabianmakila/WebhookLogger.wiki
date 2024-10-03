@@ -1,4 +1,4 @@
-Each of the events can be configured seperately. By default only the chat logging is enabled.
+Each of the events can be configured seperately.
 
 The format in each event configuration supports [MiniMessage](https://docs.advntr.dev/minimessage/format.html) and [MiniPlaceholders](https://github.com/MiniPlaceholders/MiniPlaceholders/wiki/User-Getting-Started).
 
