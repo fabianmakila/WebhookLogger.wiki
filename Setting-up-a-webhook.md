@@ -5,7 +5,7 @@ Start by clicking the "Edit Channel" icon on the right side of the text channel.
 Next navigate to the "Integrations" tab on the sidebar and click the "Create Webhook" button.
 
 > [!TIP]
-> It is recommended to create a new webhook for every single WebhookLogger instance to work around Discord's rate limits.
+> To circumvent Discord's rate limits, it's recommended to separate each of the webhooks into their own text channels. (1 webhook per text channel)
 
 ![integrations-create-webhook](https://github.com/fabianmakila/WebhookChatLogger/assets/44451855/edbab549-ead1-4edc-ac04-54bf75a58221)
 
