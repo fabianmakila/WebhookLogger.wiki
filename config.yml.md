@@ -15,7 +15,7 @@ webhooks:
   - CHAT
 ```
 
-Instructions on how to acquire the webhook URL can be found here.
+Instructions on how to acquire the webhook URL can be found [here](./setting-up-a-webhook).
 
 ### Multiple webhooks
 Defining multiple webhooks is just a simple matter of copy pasting the existing webhook like this:
