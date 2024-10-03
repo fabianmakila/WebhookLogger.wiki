@@ -12,24 +12,16 @@ Some event formats also support additional placeholders which are listed below.
 
 ## Chat
 
-### enabled
-**Description:** Whether chat messages will be logged.  
-**Default:** `true`
-
 ### format
 **Description:** The webhook format for chat messages.  
 **Default:** `<cancelled>[<timestamp>] <audience_name>: <message>`  
 **Placeholders:** `<message>`, `<cancelled>`
 
 ### logCancelled
-**Description:** Whether cancelled chat messages will be logged.  
+**Description:** Whether this event should be logged even when cancelled.
 **Default:** `true`
 
 ## Command
-
-### enabled
-**Description:** Whether commands will be logged.  
-**Default:** `false`
 
 ### format
 **Description:** The webhook format for executed commands.  
@@ -37,7 +29,7 @@ Some event formats also support additional placeholders which are listed below.
 **Placeholders:** `<command>`, `<cancelled>`
 
 ### logCancelled
-**Description:** Whether cancelled commands will be logged.  
+**Description:** Whether this event should be logged even when cancelled.
 **Default:** `true`
 
 ### logConsole
@@ -50,24 +42,16 @@ Some event formats also support additional placeholders which are listed below.
 
 ## Death
 
-### enabled
-**Description:** Whether player deaths will be logged.  
-**Default:** `false`
-
 ### format
 **Description:** The webhook format for when a player dies.  
 **Default:** `<cancelled>[<timestamp>] <message> (<location>)`  
 **Placeholders:** `<message>`, `<location>` `<cancelled>`
 
 ### logCancelled
-**Description:** Whether cancelled death events will be logged.  
+**Description:** Whether this event should be logged even when cancelled.
 **Default:** `false`
 
 ## Join/Quit
-
-### enabled
-**Description:** Whether player joins and quits will be logged.  
-**Default:** `false`
 
 ### format
 **Description:** The webhook format for when a player joins or quits.  
