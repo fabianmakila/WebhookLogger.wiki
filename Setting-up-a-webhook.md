@@ -1,4 +1,3 @@
-## Setup
 Start by clicking the "Edit Channel" icon on the right side of the text channel.
 
 ![edit-channel](https://github.com/fabianmakila/WebhookChatLogger/assets/44451855/33fe2ecf-e0ca-4ed8-86cc-9f213cf4f185)
