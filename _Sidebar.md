@@ -4,4 +4,4 @@
 - [events.yml](./events.yml)
 
 # Guides
-- [Discord](./discord)
+- [Setting up a webhook](./setting-up-a-webhook)
