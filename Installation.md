@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> WebhookLogger requires Java 17 or higher
+> WebhookLogger requires Java 21 or higher. A LTS release of Java is recommended.
 
 ## Paper
 1. Download latest release from [Modrinth](https://modrinth.com/plugin/webhooklogger) or [Github](https://github.com/fabianmakila/WebhookLogger/releases).
