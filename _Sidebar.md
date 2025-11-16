@@ -1,7 +1,7 @@
-# Setup
+## Getting started
 - [Installing the plugin](./installing-the-plugin)
-- [Setting up a webhook](./setting-up-a-webhook)
+- [Creating a webhook](./creating-a-webhook)
 
-# Configuration
+## Configuration
 - [config.yml](./config.yml)
 - [events.yml](./events.yml)
