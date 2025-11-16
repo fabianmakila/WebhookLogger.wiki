@@ -7,8 +7,6 @@ This is where you define the webhook URL's and which events go to which webhook.
 
 The default configuration section will look like this:
 ```yml
-# You should only configure 1 webhook per Discord channel to avoid rate limits.
-# Available events: CHAT, COMMAND, DEATH and JOINQUIT
 webhooks:
 - url: ''
   events:
@@ -20,8 +18,6 @@ Instructions on how to acquire the webhook URL can be found [here](./setting-up-
 ### Multiple webhooks
 Defining multiple webhooks is just a simple matter of copy pasting the existing webhook like this:
 ```yml
-# You should only configure 1 webhook per Discord channel to avoid rate limits.
-# Available events: CHAT, COMMAND, DEATH and JOINQUIT
 webhooks:
 - url: 'https://discord.com/api/webhooks/<id>/<token>'
   events:
