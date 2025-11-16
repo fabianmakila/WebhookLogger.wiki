@@ -34,17 +34,56 @@ webhooks:
 
 In the example above we've defined 2 webhooks. First one logging `CHAT` and `COMMAND` events and the second one just the `DEATH` event.
 
+### Optional settings
+There are additional settings you may optionally configure per webhook.
 
-## Message send rate
-To circumvent Discord's rate limits WebhookLogger buffers incoming events and sends them as a one message every x seconds.
-The `sendRate` configuration option controls the interval in which the plugin sends the buffered messages.
-
-```yml
-# How often to send messages (in seconds).
-# Should be a value between 1 and 10.
-# The default value is 5.
-sendRate: 5
-```
+<table>
+  <tr>
+    <th>
+      Name
+    </th>
+    <th>
+      Description
+    </th>
+    <th>
+      Default value
+    </th>
+  </tr>
+  <tr>
+    <td>
+      send-rate
+    </td>
+    <td>
+      In seconds, how often buffered events are sent to Discord. To avoid rate limiting, this should never be below 5 seconds.
+    </td>
+    <td>
+      5
+    </td>
+  </tr>
+    <tr>
+    <td>
+      message-style
+    </td>
+    <td>
+      Supported styles are <code>NORMAL</code> or <code>CODE_BLOCK</code>. Code block takes more space but supports 16 colors.
+    </td>
+    <td>
+      NORMAL
+    </td>
+  </tr>
+  </tr>
+    <tr>
+    <td>
+      minimum-queue-size
+    </td>
+    <td>
+      How many events need to be queued before sending. Useful for grouping events and sending them in bulk.
+    </td>
+    <td>
+     1
+    </td>
+  </tr>
+</table>
 
 ## Text replacements
 ```yml
